@@ -1,152 +1,204 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
+    "name": "Brecken Marome",
+    "label": "Psychology Ph.D. Student, The University of Chicago",
+    "email": "brecken@uchicago.edu",
     "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "website": "https://breckenmarome.com",
+    "summary": "Computational cognitive neuroscience PhD student with expertise in EEG-based multivariate decoding, statistical modeling, and machine learning, seeking a research internship applying quantitative methods.",
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Earth",
-      "countryCode": "US",
+      "city": "",
+      "countryCode": "",
       "region": ""
     },
     "profiles": [
       {
         "network": "Google Scholar",
         "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+        "url": "https://scholar.google.com/citations?user=rCXzPgUAAAAJ"
       },
       {
         "network": "ORCID",
         "username": "",
-        "url": "http://orcid.org/yourorcidurl"
+        "url": "https://orcid.org/0009-0009-0186-6854"
       },
       {
         "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "username": "btmarome",
+        "url": "https://github.com/btmarome"
       }
     ]
   },
-  "work": [],
+  "work": [
+    {
+      "company": "Awh/Vogel Lab, The University of Chicago",
+      "position": "Doctoral Student",
+      "startDate": "2025-08",
+      "endDate": "",
+      "summary": "PIs: Edward Awh, Ph.D., Edward Vogel, Ph.D. Topics: attention, EEG, working memory",
+      "highlights": []
+    },
+    {
+      "company": "Memory, Emotion, Thought, and Awareness (META) Lab, UCSB",
+      "position": "Researcher",
+      "startDate": "2023-06",
+      "endDate": "2025-11",
+      "summary": "PI: Jonathan W. Schooler, Ph.D. Advisor: Shivang Shelat. Topics: long-term memory, memorability, mind wandering, phenomenology",
+      "highlights": []
+    },
+    {
+      "company": "Perception, Cognition, and Action (PCA) Lab, UCSB",
+      "position": "Research Assistant",
+      "startDate": "2024-01",
+      "endDate": "2025-06",
+      "summary": "PI: Tommy Sprague, Ph.D. Advisor: Alison Li. Topics: EEG, fMRI, saccades, uncertainty, working memory",
+      "highlights": []
+    },
+    {
+      "company": "Attention Lab, UCSB",
+      "position": "Research Assistant",
+      "startDate": "2023-06",
+      "endDate": "2024-12",
+      "summary": "PI: Barry Giesbrecht, Ph.D. Advisor: Anne Milner, Ph.D. Topics: attention, exercise, EEG, salience, virtual reality",
+      "highlights": []
+    },
+    {
+      "company": "Research Mentorship",
+      "position": "Mentor",
+      "startDate": "2024-06",
+      "endDate": "",
+      "summary": "Train research assistants in neuroscience procedures; resulted in co-authored publications and presentations.",
+      "highlights": []
+    }
+  ],
   "education": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
+      "institution": "The University of Chicago",
+      "area": "Psychology (Focus: Computational Cognitive Neuroscience)",
+      "studyType": "Ph.D.",
+      "startDate": "2025-08",
+      "endDate": "",
       "gpa": null,
       "courses": []
     },
     {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
-    },
-    {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
+      "institution": "University of California, Santa Barbara",
+      "area": "Psychological and Brain Sciences (Minor: Philosophy)",
+      "studyType": "B.S.",
+      "startDate": "2021-09",
+      "endDate": "2024-12",
       "gpa": null,
       "courses": []
     }
   ],
-  "skills": [],
+  "skills": [
+    {
+      "name": "Programming",
+      "keywords": ["Python", "JavaScript/HTML", "C++", "R", "MATLAB"]
+    },
+    {
+      "name": "Experiment building",
+      "keywords": ["PsychoPy", "jsPsych", "Qualtrics"]
+    },
+    {
+      "name": "Statistics",
+      "keywords": ["Linear mixed-effects models", "Logistic regression", "t-tests", "ANOVAs", "Repeated measures correlations", "Bayesian modeling"]
+    },
+    {
+      "name": "Machine learning",
+      "keywords": ["Classification models", "Unsupervised learning", "Decoding"]
+    },
+    {
+      "name": "Data collection",
+      "keywords": ["fMRI", "EEG", "Eye-tracking"]
+    }
+  ],
   "languages": [],
   "interests": [],
   "references": [],
   "publications": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "http://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "name": "The veil of distraction: Mind-wandering and memorability jointly shape visual recognition and recall",
+      "publisher": "Memory & Cognition",
+      "releaseDate": "2026",
+      "website": "https://doi.org/10.3758/s13421-025-01811-z",
+      "summary": "Shelat, S., Marome, B., Lopez, C., Giesbrecht, B., & Schooler, J. W."
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "http://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
-    },
-    {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "http://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
-    },
-    {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "http://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "name": "The phenomenology of encoding: Experience sampling reveals thoughts associated with the retention of visual and verbal materials",
+      "publisher": "Consciousness and Cognition, 136, 103958",
+      "releaseDate": "2025",
+      "website": "https://doi.org/10.1016/j.concog.2025.103958",
+      "summary": "Marome, B.*, Shelat, S.*, & Schooler, J. W."
     }
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
+      "name": "Disentangling neural signatures of working memory storage and cognitive effort",
+      "event": "Institute for Mind and Biology (IMB) ProSeminar, UChicago (upcoming)",
+      "date": "2026-12",
+      "location": "",
+      "description": "Talk"
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
+      "name": "Disentangling neural signatures of working memory storage and cognitive effort",
+      "event": "Object, Perception, Attention, and Memory (OPAM) Conference",
+      "date": "2026-11",
+      "location": "",
+      "description": "Talk"
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
+      "name": "Multivariate decoding of electrophysiological activity corroborates a post-perceptual locus of working memory gating",
+      "event": "Psychonomic Society 67th Annual Meeting",
+      "date": "2026-11",
+      "location": "",
+      "description": "Poster"
     },
     {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
+      "name": "Disentangling neural signatures of working memory storage and cognitive effort",
+      "event": "Working Memory Symposium",
+      "date": "2026-07",
+      "location": "",
+      "description": "Talk"
+    },
+    {
+      "name": "Electrophysiological evidence for dissociation between covert spatial attention and working memory gating",
+      "event": "Cognition Workshop Data Blitz, UChicago",
+      "date": "2026-05",
+      "location": "",
+      "description": "Talk"
+    },
+    {
+      "name": "Electrophysiological evidence for dissociation between covert spatial attention and working memory gating",
+      "event": "Vision Sciences Society (VSS) Annual Meeting",
+      "date": "2026-05",
+      "location": "",
+      "description": "Poster"
+    },
+    {
+      "name": "Mind-wandering during encoding impairs recognition for both forgettable and memorable complex scenes",
+      "event": "Vision Sciences Society (VSS) Annual Meeting",
+      "date": "2024-05",
+      "location": "",
+      "description": "Poster"
+    },
+    {
+      "name": "Phenomenology of thought during memory encoding for verbal and visual material",
+      "event": "Undergraduate Research and Creative Activities Colloquium, UCSB",
+      "date": "2024-05",
+      "location": "",
+      "description": "Poster"
+    },
+    {
+      "name": "Subconscious coaching influences on athletic intrinsic factors",
+      "event": "Psychology 120L: Advanced Research Methods Colloquium, UCSB",
+      "date": "2023-06",
+      "location": "",
+      "description": "Poster (Best Poster Award)"
     }
   ],
-  "teaching": [
-    {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
-    },
-    {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
-    }
-  ],
-  "portfolio": [
-    {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
-    }
-  ]
+  "teaching": [],
+  "portfolio": []
 }
